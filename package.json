@@ -32,6 +32,7 @@
   },
   "scripts": {
     "test": "vitest run",
+    "rehearsal": "node scripts/rehearsal-lamps.mjs",
     "lint": "eslint",
     "prepublishOnly": "rm -rf dist && rollup -c"
   },
